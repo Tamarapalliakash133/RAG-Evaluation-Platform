@@ -1,0 +1,46 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the warranty period and does it cover water damage?",
+    "retrieved_chunks": [
+      {
+        "id": "c1",
+        "text": "The product comes with a 12-month warranty."
+      },
+      {
+        "id": "c2",
+        "text": "Water damage is excluded from warranty coverage."
+      },
+      {
+        "id": "c3",
+        "text": "Free shipping is available on all orders."
+      }
+    ],
+    "generated_answer": "The warranty lasts 12 months and covers water damage.",
+    "actual_document": "The product comes with a 12-month warranty. Water damage is excluded from warranty coverage. Free shipping is available on all orders.",
+    "relevant_chunk_ids": ["c1", "c2"],
+    "reference_answer": "The warranty lasts 12 months and does not cover water damage."
+  },
+  {
+    "id": "q2",
+    "question": "How long does delivery take and what is the shipping cost?",
+    "retrieved_chunks": [
+      {
+        "id": "c4",
+        "text": "Standard delivery takes 3 to 5 business days."
+      },
+      {
+        "id": "c5",
+        "text": "Standard shipping costs 50 rupees."
+      },
+      {
+        "id": "c6",
+        "text": "Customers can cancel orders before dispatch."
+      }
+    ],
+    "generated_answer": "Standard delivery takes 3 to 5 business days and costs 50 rupees.",
+    "actual_document": "Standard delivery takes 3 to 5 business days. Standard shipping costs 50 rupees. Customers can cancel orders before dispatch.",
+    "relevant_chunk_ids": ["c4", "c5"],
+    "reference_answer": "Standard delivery takes 3 to 5 business days and costs 50 rupees."
+  }
+]
