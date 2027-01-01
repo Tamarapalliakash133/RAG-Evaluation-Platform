@@ -5,4 +5,19 @@
 .dataset-guide pre{padding:20px;background:#101e30;color:#dcece8;border-radius:8px;overflow:auto;font-size:12px;line-height:1.7}
 .dataset-guide li{margin:10px 0;line-height:1.6;color:#53667a}
 .mobile-dataset-guide{display:none}
+#cards{display:block}
+.metric-group{border:1px solid #dfe6ee;border-top:3px solid #338774;border-radius:10px;background:#fff;padding:20px;margin:18px 0}
+.generator-group{border-top-color:#7971bd}
+.metric-group h3{margin:0;font-size:17px}
+.metric-group>p{margin:7px 0 18px;font-size:12px}
+.metric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:14px}
+.metric-grid .card{padding:18px;background:#f8fafc;min-width:0}
+.metric-grid .card small{display:block;margin-top:8px;font-size:11px}
+.question-metric-groups{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.question-metric-groups .metric-group{min-width:0}
+.judge-result{padding:14px 0;border-top:1px solid #e5eaf0}
+.judge-result .section-head{align-items:flex-start}
+.judge-result p{font-size:12px;margin-bottom:0;overflow-wrap:anywhere}
+.metric-empty{color:#78879a;font-size:13px}
+@media(max-width:1000px){.question-metric-groups{grid-template-columns:1fr;gap:0}}
 @media(max-width:900px){.mobile-dataset-guide{display:inline-block}}
