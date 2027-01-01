@@ -1,0 +1,8 @@
+.dataset-guide-button{display:block;width:100%;margin-top:12px;text-align:left;background:transparent;border:1px solid #34465e;color:#c3cfdf;font-size:12px}
+.dataset-guide-button:hover{background:#23364c}
+.dataset-guide{width:min(780px,calc(100% - 32px));max-height:85vh;overflow:auto;padding:28px;border:1px solid #dce3eb;border-radius:12px;color:#19283b;box-shadow:0 24px 80px #101e3033}
+.dataset-guide::backdrop{background:#101e3099}
+.dataset-guide pre{padding:20px;background:#101e30;color:#dcece8;border-radius:8px;overflow:auto;font-size:12px;line-height:1.7}
+.dataset-guide li{margin:10px 0;line-height:1.6;color:#53667a}
+.mobile-dataset-guide{display:none}
+@media(max-width:900px){.mobile-dataset-guide{display:inline-block}}
