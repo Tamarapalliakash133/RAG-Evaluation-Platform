@@ -19,5 +19,10 @@
 .judge-result .section-head{align-items:flex-start}
 .judge-result p{font-size:12px;margin-bottom:0;overflow-wrap:anywhere}
 .metric-empty{color:#78879a;font-size:13px}
+.diagnostics{margin:20px 0;padding:20px;border:1px solid #e8dcc2;border-radius:10px;background:#fffcf5}
+.diagnostics h3{margin:0;font-size:16px}
+.diagnostics p{font-size:12px;line-height:1.7;color:#645c4d}
+.finding{border-top:1px solid #e8dcc2;padding:16px 0 4px}
+.finding .badge{background:#fff0d5;color:#83551c}
 @media(max-width:1000px){.question-metric-groups{grid-template-columns:1fr;gap:0}}
 @media(max-width:900px){.mobile-dataset-guide{display:inline-block}}
